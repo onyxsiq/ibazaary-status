@@ -1,16 +1,8 @@
 {
   "service": "Supabase licensing database",
-  "lastCheckedAt": "2026-12-08T21:55:42Z",
+  "lastCheckedAt": "2026-12-09T14:45:22Z",
   "healthy": true,
   "checks": [
-    {
-      "checkedAt": "2026-11-08T21:59:24Z",
-      "healthy": true
-    },
-    {
-      "checkedAt": "2026-11-09T09:44:13Z",
-      "healthy": true
-    },
     {
       "checkedAt": "2026-11-09T20:41:53Z",
       "healthy": true
@@ -253,6 +245,10 @@
     },
     {
       "checkedAt": "2026-12-08T21:55:42Z",
+      "healthy": true
+    },
+    {
+      "checkedAt": "2026-12-09T14:45:22Z",
       "healthy": true
     }
   ]
